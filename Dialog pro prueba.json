@@ -1,0 +1,10 @@
+{
+"version": "2.1",
+"title": "New update",
+"NewVersion": "2.1",
+"downloadLink": "https://t.me/FwDialogs",
+"changeLogMessage": "Hello Fireway",
+"negativebtn": "close",
+"positivebtn": "update now",
+"changelogTitle": "Changelogs"
+}
